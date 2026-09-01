@@ -3,7 +3,7 @@ import bcrypt from "bcryptjs";
 
 const db = new PrismaClient();
 
-const email = "strateliers@gmail.com";
+const email = "srateliers@gmail.com";
 const password = "AdminStrateliers@password123";
 
 try {
