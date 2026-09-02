@@ -1,6 +1,6 @@
-# SR Ateliers — Production E-commerce Foundation
+# SR Atliers — Production E-commerce Foundation
 
-SR Ateliers is a React/Vite storefront backed by Express, Prisma and PostgreSQL.
+SR Atliers is a React/Vite storefront backed by Express, Prisma and PostgreSQL.
 
 ## Included
 - Responsive storefront with 107 catalog products

@@ -663,7 +663,7 @@ app.post(
           .join('\n');
 
       const message =
-        `Hello SR Ateliers, I want to confirm my order.\n\n` +
+        `Hello SR Atliers, I want to confirm my order.\n\n` +
         `Order ID: ${order.id}\n` +
         `Customer: ${name}\n` +
         `Mobile: ${phone}\n` +
@@ -1034,7 +1034,7 @@ const server = app.listen(
   PORT,
   () =>
     console.log(
-      `SR Ateliers API listening on ${PORT}`
+      `SR Atliers API listening on ${PORT}`
     )
 );
 

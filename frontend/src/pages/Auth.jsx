@@ -16,7 +16,7 @@ export default function Auth(){
      nav(isAdmin?'/admin':(loc.state?.from||'/account'),{replace:true});
    } catch(err){setError(err.message)} finally{setBusy(false)}
  };
- return <main className="auth container"><div className="auth-card"><span className="eyebrow">SR ATELIERS</span><h1>{isAdmin?'Admin login':mode==='login'?'Welcome back':'Create your account'}</h1><p>{isAdmin?'Authorized store administrators only.':mode==='login'?'Sign in to manage orders and saved styles.':'Join for faster checkout and wishlist access.'}</p>
+ return <main className="auth container"><div className="auth-card"><span className="eyebrow">SR Atliers</span><h1>{isAdmin?'Admin login':mode==='login'?'Welcome back':'Create your account'}</h1><p>{isAdmin?'Authorized store administrators only.':mode==='login'?'Sign in to manage orders and saved styles.':'Join for faster checkout and wishlist access.'}</p>
  {error&&<div className="form-error">{error}</div>}
  <form onSubmit={submit}>{!isAdmin&&mode==='signup'&&<input name="name" placeholder="Full name" autoComplete="name" required/>}<input name="email" type="email" placeholder={isAdmin?'Admin email':'Email address'} autoComplete="email" required/><input name="password" type="password" placeholder="Password" minLength="8" autoComplete={mode==='login'?'current-password':'new-password'} required/><button className="btn primary full" disabled={busy}>{busy?(isAdmin?'Signing in…':mode==='login'?'Signing in…':'Creating account…'):(isAdmin?'Sign in as admin':mode==='login'?'Sign in':'Create account')}</button></form>
  {!isAdmin&&mode==='login'&&<Link className="admin-login-link" to="/admin/login">Admin login</Link>}

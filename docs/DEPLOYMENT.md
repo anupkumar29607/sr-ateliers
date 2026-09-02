@@ -1,4 +1,4 @@
-# SR Ateliers deployment checklist
+# SR Atliers deployment checklist
 
 ## What is now production-ready
 - Customer signup/login validates credentials against PostgreSQL with bcrypt password hashes.

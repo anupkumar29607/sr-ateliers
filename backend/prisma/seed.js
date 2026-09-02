@@ -9,7 +9,7 @@ const run=async()=>{
  const password=process.env.ADMIN_PASSWORD;
  if(!password||password.length<12) throw new Error('Set ADMIN_PASSWORD to a strong password of at least 12 characters before seeding.');
  const passwordHash=await bcrypt.hash(password,12);
- await db.user.upsert({where:{email},update:{name:'SR Ateliers Admin',passwordHash,role:'ADMIN'},create:{name:'SR Ateliers Admin',email,passwordHash,role:'ADMIN'}});
+ await db.user.upsert({where:{email},update:{name:'SR Atliers Admin',passwordHash,role:'ADMIN'},create:{name:'SR Atliers Admin',email,passwordHash,role:'ADMIN'}});
  for(const p of products) await db.product.upsert({where:{slug:p.slug},update:{name:p.name,category:p.category,subcategory:p.subcategory,description:p.description,details:p.details,price:p.price,compareAtPrice:p.compareAtPrice,images:p.images,sizes:p.sizes,stock:p.stock,active:true},create:{slug:p.slug,name:p.name,category:p.category,subcategory:p.subcategory,description:p.description,details:p.details,price:p.price,compareAtPrice:p.compareAtPrice,images:p.images,sizes:p.sizes,stock:p.stock}});
  console.log(`Seeded admin ${email} and ${products.length} products`);
 };

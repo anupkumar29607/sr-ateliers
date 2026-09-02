@@ -58,7 +58,7 @@ export default function Checkout() {
 
                 <p>
                     Your order has been recorded. Continue in WhatsApp
-                    to confirm the order and payment with SR Ateliers.
+                    to confirm the order and payment with SR Atliers.
                 </p>
 
                 <b>Order ID: {done.id}</b>
@@ -274,7 +274,7 @@ export default function Checkout() {
 
                                 <small>
                                     Your order details open in WhatsApp.
-                                    SR Ateliers can confirm the order
+                                    SR Atliers can confirm the order
                                     and share/accept the agreed payment
                                     method there.
                                 </small>

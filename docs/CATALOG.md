@@ -1,4 +1,4 @@
-# SR Ateliers Catalog
+# SR Atliers Catalog
 
 The catalog contains 107 products based on the supplied product imagery. Product names and descriptions are editorial catalog copy created for the storefront from the visible designs; they are not manufacturer specifications.
 
