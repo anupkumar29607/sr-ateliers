@@ -84,9 +84,9 @@ export default function Header() {
         .sr-header { position:sticky; top:0; z-index:100; background:rgba(249,247,242,.97); color:#20201c; border-bottom:1px solid #e5e0d7; backdrop-filter:blur(16px); }
         .sr-announcement { min-height:29px; padding:6px 16px; display:flex; align-items:center; justify-content:center; background:#20201c; color:#f9f7f2; font-size:9px; letter-spacing:.16em; text-transform:uppercase; text-align:center; }
         .sr-nav-wrap { width:min(1500px,calc(100% - 64px)); margin:0 auto; }
-        .sr-nav { min-height:82px; display:grid; grid-template-columns:150px minmax(0,1fr) 180px; align-items:center; gap:28px; }
-        .sr-logo { width:112px; height:64px; display:flex; align-items:center; justify-content:flex-start; overflow:hidden; }
-        .sr-logo img { display:block; width:100%; height:100%; object-fit:contain; transform:scale(1.35); transform-origin:left center; }
+        .sr-nav { min-height:88px; display:grid; grid-template-columns:170px minmax(0,1fr) 180px; align-items:center; gap:24px; }
+        .sr-logo { width:150px; height:82px; display:flex; align-items:center; justify-content:flex-start; overflow:visible; flex-shrink:0; }
+        .sr-logo img { display:block; width:100%; height:100%; object-fit:contain; object-position:left center; transform:none; }
         .sr-nav-links { display:flex; align-items:center; justify-content:center; gap:clamp(15px,2.4vw,36px); }
         .sr-nav-links a { position:relative; padding:12px 0; color:#393831; text-decoration:none; font-size:10px; letter-spacing:.13em; text-transform:uppercase; white-space:nowrap; }
         .sr-nav-links a:after { content:''; position:absolute; left:0; bottom:6px; width:100%; height:1px; background:#393831; transform:scaleX(0); transform-origin:right; transition:transform .25s ease; }
@@ -113,12 +113,12 @@ export default function Header() {
         .sr-search-popular button { border:0; padding:4px 0; background:transparent; color:#393831; font:inherit; font-size:10px; text-decoration:underline; text-underline-offset:3px; cursor:pointer; }
         .sr-mobile-toggle,.sr-mobile-menu { display:none; }
         @keyframes sr-search-in { from {opacity:0;transform:translateY(-5px)} to {opacity:1;transform:translateY(0)} }
-        @media(max-width:1050px) { .sr-nav-wrap{width:calc(100% - 40px)} .sr-nav{grid-template-columns:115px minmax(0,1fr) 155px;gap:12px} .sr-nav-links{gap:15px} .sr-nav-links a{font-size:9px;letter-spacing:.09em} .sr-actions{gap:12px} .sr-logo{width:104px} .sr-search-suggestions,.sr-search-form{max-width:560px} }
+        @media(max-width:1050px) { .sr-nav-wrap{width:calc(100% - 40px)} .sr-nav{grid-template-columns:145px minmax(0,1fr) 155px;gap:12px} .sr-nav-links{gap:15px} .sr-nav-links a{font-size:9px;letter-spacing:.09em} .sr-actions{gap:12px} .sr-logo{width:132px;height:76px} .sr-search-suggestions,.sr-search-form{max-width:560px} }
         @media(max-width:780px) {
           .sr-announcement{min-height:27px;font-size:8px;letter-spacing:.11em}
           .sr-nav-wrap{width:calc(100% - 32px)}
-          .sr-nav{min-height:68px;display:flex;justify-content:space-between;gap:10px}
-          .sr-logo{width:100px;height:56px}
+          .sr-nav{min-height:76px;display:flex;justify-content:space-between;gap:10px}
+          .sr-logo{width:116px;height:68px}
           .sr-nav-links{display:none}
           .sr-actions{gap:12px}
           .sr-actions .sr-account-link{display:none}
@@ -132,7 +132,7 @@ export default function Header() {
           .sr-mobile-menu a{display:flex;align-items:center;justify-content:space-between;padding:16px 0;border-bottom:1px solid #e5e0d7;color:#292923;text-decoration:none;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
           .sr-mobile-menu a svg{width:13px;height:13px;color:#888477}
         }
-        @media(max-width:380px) { .sr-actions{gap:8px} .sr-nav-wrap{width:calc(100% - 24px)} .sr-logo{width:90px} .sr-search-chip{font-size:10px} }
+        @media(max-width:380px) { .sr-actions{gap:8px} .sr-nav-wrap{width:calc(100% - 24px)} .sr-logo{width:104px;height:62px} .sr-search-chip{font-size:10px} }
         @media(prefers-reduced-motion:reduce) { .sr-nav-links a:after,.sr-mobile-menu,.sr-search-row{animation:none;transition:none} }
       `}</style>
 
